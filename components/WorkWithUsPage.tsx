@@ -40,13 +40,28 @@ const RECRUITMENT_TIMELINES: {
   {
     title: 'Freshmen + Transfers',
     items: [
-      { date: 'Late Sep', event: 'Applications Open' },
+      { date: '9/28', event: 'Applications Open' },
       {
-        date: 'Sep–Oct 15',
-        event: 'Freshmen Mentorship Program',
-        detail: 'More info coming soon',
+        date: '10/5',
+        event: 'Info Session & Speed Coffee Chats',
+        detail: '5–6pm · Hollister 110',
       },
-      { date: '10/15', event: 'Applications Due' },
+      {
+        date: '10/6',
+        event: 'Developer Technical Workshop',
+        detail: '7–8pm · Hollister 314',
+      },
+      {
+        date: '10/8',
+        event: 'H4I x DTI x CDS: Behind the Projects (Panel)',
+        detail: '5–6pm · Statler 165',
+      },
+      {
+        date: '10/14',
+        event: 'Design Technical Workshop',
+        detail: '5–6pm · Statler 291',
+      },
+      { date: '10/15', event: 'Applications Close' },
     ],
   },
 ];
@@ -175,7 +190,7 @@ const StudentsSection: React.FC = () => (
         Passionate about software and social impact? Looking for a unique and close-knit community? Join us. Our mission gives you a distinct experience to develop technical skills and work with nonprofit clients — applying what you learn to lives that need it.
       </p>
       <p className="text-slate-500 text-sm md:text-base font-light leading-relaxed mt-3 max-w-3xl">
-        Fall 2026 upperclassmen applications are open — due September 3rd at 11:59 PM.
+        Fall 2026 freshman and transfer applications are open — due October 15th.
       </p>
       <div className="mt-6 flex flex-wrap items-center gap-3">
         <a

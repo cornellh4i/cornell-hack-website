@@ -6,6 +6,7 @@ import {
   type TeamCategory,
 } from '../data/team';
 import AlumniLogoWall from './AlumniLogoWall';
+import { APPLICATIONS_URL } from '../utils/links';
 
 interface AboutPageProps {
   /** Height of the fixed top nav so the hero clears it on every screen. */
@@ -105,14 +106,14 @@ const AboutPage: React.FC<AboutPageProps> = ({ navClearance }) => {
                 <br />
                 Built by students
               </p>
-              {/* Non-button: looks like a chip, but isn't interactive. */}
-              <span
-                className="inline-block mt-3 px-4 py-2 rounded-full bg-[#E8F1F8] text-[#17558E] text-sm font-medium select-none cursor-default"
-                role="note"
-                aria-label="Application status"
+              <a
+                href={APPLICATIONS_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block mt-3 px-4 py-2 rounded-full bg-[#E8F1F8] text-[#17558E] text-sm font-medium hover:bg-[#d5e6f3] transition-colors"
               >
-                Check here for applications later
-              </span>
+                Freshmen & Transfer Applications
+              </a>
             </div>
           </div>
 

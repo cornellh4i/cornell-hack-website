@@ -31,13 +31,13 @@ export const SPONSORSHIP_PACKAGE_URL =
 export const ROLE_DETAILS_URL =
   'https://h4i.notion.site/Member-Position-Descriptions-2e22a21bd9e84403a36936876508d7ac';
 
-/* Fall 2026 upperclassmen application form. */
+/* Fall 2026 freshman and transfer application form. */
 export const APPLICATIONS_URL =
-  'https://docs.google.com/forms/d/e/1FAIpQLScx4HAEDl6uVLlp7Q7UBNGwmRh__2navHvx-5-feElwxnX_TA/viewform?usp=dialog';
+  'https://docs.google.com/forms/d/e/1FAIpQLSfeTEchvFzzBwAsgVm87OJoaRcUF03TEWwjCnR-xUhZtAwgTg/viewform?usp=dialog';
 
 /* Fall 2026 coffee chat pairing sign-up. */
 export const COFFEE_CHATS_URL =
-  'https://docs.google.com/forms/d/e/1FAIpQLScIvT8NbD5dQ1Mbx2auRa1mUcc4vrBH2vnRLCU-bOvmiwu9iQ/viewform?usp=dialog';
+  'https://docs.google.com/forms/d/e/1FAIpQLSex4DT7-O9tFl_bjoowCxBMj0PT0MJ2xjRGvypqFXgsANij0g/viewform?usp=dialog';
 
 /* H4I publication on Medium where the team writes long-form
  * project recaps. Linked from the Our Work page footer. */
